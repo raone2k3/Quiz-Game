@@ -1,36 +1,32 @@
 # Quiz Game 🎯
 
-A simple and interactive quiz game built using HTML, CSS, and JavaScript.
+A simple interactive quiz game built using HTML, CSS, and JavaScript.
 
-## 📌 About the Project
+## 🌐 Live Demo
 
-This project is a browser-based quiz game designed to test the user's knowledge through multiple-choice questions.
+[Play the Quiz Game](https://raone2k3.github.io/Quiz-Game/)
 
-The game uses JavaScript to handle the quiz logic, calculate the score, and provide an interactive experience.
-
-## 🚀 Features
-
-- Multiple-choice questions
-- Interactive quiz interface
-- Score calculation
-- Instant answer feedback
-- Next question functionality
-- Simple and responsive design
-- Built completely with frontend technologies
-
-## 🛠️ Technologies Used
+## 🛠️ Technologies
 
 - HTML5
 - CSS3
 - JavaScript
 
+## ✨ Features
+
+- Interactive questions
+- Multiple-choice answers
+- Score calculation
+- Responsive interface
+
 ## 📂 Project Structure
 
-```text
 Quiz-Game/
-│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-```
+
+## 👨‍💻 Author
+
+Rehan Ahamed
